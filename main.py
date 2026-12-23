@@ -5,3 +5,5 @@ def read_pdf(filename: str):
         content = f.read()
 
     return content
+
+# This will cause a merge conflict
